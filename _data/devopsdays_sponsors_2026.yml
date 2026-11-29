@@ -89,7 +89,7 @@ tiers:
   - label: "Community & Media Partners"
     size: community
     items:
-      - name: "IOD
+      - name: "IOD"
         url: "https://iamondemand.com"
         logo: "/assets/images/sponsor-logos/IOD-SQ.png"
       - name: "Cloud Native OSS"
