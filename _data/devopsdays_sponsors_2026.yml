@@ -72,6 +72,9 @@ tiers:
       - name: "Echo"
         url: "https://echo.ai"
         logo: "/assets/images/sponsor-logos/echo-SQ.png"
+      - name: "Oracle Cloud"
+        url: "https://oracle.com"
+        logo: "/assets/images/sponsor-logos/oracle-SQ.png"
 
   - label: "Silver Sponsor"
     size: community
