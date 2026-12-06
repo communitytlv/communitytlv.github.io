@@ -5,7 +5,7 @@ menu_title: AWS Experience Floor28 | May 29, 2024
 description: <h3>AWS Experience Floor28 | May 29, 2024</h3>
 cta: <br/><ul class="actions"><li><a href="https://rtfmp.lease/AWS-DevOps-2024Event-Videos" class="button special fit" target="_blank"> WATCH VIDEOS</a></li><li><a href="https://rtfmp.lease/AWS-DevOps-2024Event-Pics" class="button fit" target="_blank"> VIEW PICS</a></li></ul>
 image: assets/images/pic07.jpg
-permalink: /aws-devops-community-day-2024
+permalink: /aws-devops-2024
 nav-menu: true
 
 
