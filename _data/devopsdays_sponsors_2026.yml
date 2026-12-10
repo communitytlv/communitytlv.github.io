@@ -75,6 +75,9 @@ tiers:
       - name: "Oracle Cloud"
         url: "https://oracle.com"
         logo: "/assets/images/sponsor-logos/oracle-SQ.png"
+      - name: "Grafana"
+        url: "https://grafana.com"
+        logo: "/assets/images/sponsor-logos/grafana-SQ.png"
 
   - label: "Silver Sponsor"
     size: community
