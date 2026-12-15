@@ -91,6 +91,9 @@ tiers:
       - name: "radar"
         url: "https://www.radarhq.io/"
         logo: "/assets/images/sponsor-logos/radar-SQ.png"
+      - name: "NanoSek"
+        url: "https://www.nanosek.com/""
+        logo: "/assets/images/sponsor-logos/nanosek-SQ.jpeg"
 
   - label: "Community & Media Partners"
     size: community
